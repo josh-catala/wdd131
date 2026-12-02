@@ -56,7 +56,7 @@ console.log(gpaPoints);
       
 let totalPoints = gpaPoints.reduce(getTotal);
 
-function getTotal(toal, item) {
+function getTotal(total, item) {
     return total + item;
 };
 
