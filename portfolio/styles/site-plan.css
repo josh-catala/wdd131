@@ -6,9 +6,9 @@ Fonts are separated by a | */
 :root {
   /* change the values below to your colors from your palette */
    --primary-color: #020402;
-  --secondary-color: #2e5052;
-  --accent1-color: #4da1a9;
-  --accent2-color: #a9b2ac;
+  --secondary-color: #1B4332;
+  --accent1-color: #40916C;
+  --accent2-color: #D8F3DC;
 
   /* change the values below to your chosen font(s) */
   --heading-font: "Rubik";
