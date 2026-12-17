@@ -4,19 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Recipe Book | Apple Crisp</title>
+  <title>Recipe Book</title>
 
   <meta
     name="description"
-    content="A simple recipe book featuring a warm and delicious apple crisp recipe."
+    content="Search a collection of simple and delicious recipes."
   >
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Recipe Book | Apple Crisp">
+  <meta property="og:title" content="Recipe Book">
   <meta
     property="og:description"
-    content="A simple recipe book featuring a warm and delicious apple crisp recipe."
+    content="Search a collection of simple and delicious recipes."
   >
   <meta
     property="og:url"
@@ -24,24 +24,25 @@
   >
   <meta
     property="og:image"
-    content="https://josh-catala.github.io/wdd131/recipes/images/apple-crisp.png"
+    content="https://josh-catala.github.io/wdd131/recipes/images/apple-crisp.jpg"
   >
 
   <!-- X Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Recipe Book | Apple Crisp">
+  <meta name="twitter:title" content="Recipe Book">
   <meta
     name="twitter:description"
-    content="A simple recipe book featuring a warm and delicious apple crisp recipe."
+    content="Search a collection of simple and delicious recipes."
   >
   <meta
     name="twitter:image"
-    content="https://josh-catala.github.io/wdd131/recipes/images/apple-crisp.png"
+    content="https://josh-catala.github.io/wdd131/recipes/images/apple-crisp.jpg"
   >
 
-  <link rel="icon" href="images/recipe-book.webp">
-  <link rel="apple-touch-icon" href="images/recipe-book.webp">
+  <link rel="icon" href="images/recipe-book.png">
+  <link rel="apple-touch-icon" href="images/recipe-book.png">
   <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 
 <body>
@@ -51,15 +52,15 @@
       <h1>Recipe Book</h1>
     </div>
 
-    <form class="search" role="search">
+    <form class="search" id="search-form" role="search">
       <label class="visually-hidden" for="search-input">
-        Find recipes
+        Search recipes
       </label>
 
       <input
         id="search-input"
         type="search"
-        placeholder="Find recipes"
+        placeholder="Search recipes"
       >
 
       <button type="submit" aria-label="Search">
@@ -69,40 +70,13 @@
   </header>
 
   <main>
-    <article class="recipe-card">
-      <img
-        class="recipe-image"
-        src="images/apple-crisp.jpg"
-        alt="Apple crisp served with vanilla ice cream"
-      >
+    <p
+      class="results-message"
+      id="results-message"
+      aria-live="polite"
+    ></p>
 
-      <div class="recipe-content">
-        <p class="category">Dessert</p>
-
-        <h2>Apple Crisp</h2>
-
-        <span
-          class="rating"
-          role="img"
-          aria-label="Rating: 4 out of 5 stars"
-        >
-          <span aria-hidden="true">⭐</span>
-          <span aria-hidden="true">⭐</span>
-          <span aria-hidden="true">⭐</span>
-          <span aria-hidden="true">⭐</span>
-          <span aria-hidden="true">☆</span>
-        </span>
-
-        <p class="description">
-          This warm apple crisp is an easy dessert made with sweet apples
-          and a buttery oat topping. Serve it with a scoop of vanilla ice cream.
-        </p>
-
-        <a class="recipe-link" href="#recipe-details">
-          View Recipe
-        </a>
-      </div>
-    </article>
+    <div id="recipe-container"></div>
   </main>
 
   <footer class="site-footer">
