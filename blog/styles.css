@@ -47,7 +47,7 @@ header {
 }
 
 #book-info {
-    text-align: end;
+    text-align: right;
     margin-right: 2rem;
 }
 
@@ -62,7 +62,7 @@ footer {
 }
 
 @media (min-width: 600px) {
-    #main-content {
+    .book {
         padding: 2rem;
         margin-top: 0;
         display: grid;
@@ -73,7 +73,7 @@ footer {
     }
     
     #book-info {
-        justify-content: end;
+        text-align: end;
         padding-right: 2rem;
         border-right: 3px solid gold;
     }
@@ -83,12 +83,15 @@ footer {
         display: grid;
         padding-left: 1rem;
         text-align: unset;
-        grid-template-rows: 3rem 350px 3rem;
-        justify-content: left;
+        grid-template-rows: .25fr 350px .25fr;
+        gap: none;
+        justify-content: space-between;
         align-items: center;
     }
 
     #book-intro img{
         justify-self: center;
+        width: 250px;
+        height: 337px;
     }
 } 
