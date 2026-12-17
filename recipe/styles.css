@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Open+Sans:wght@400;600&display=swap');
+
+:root {
+  --blue: #1688b5;
+  --yellow: #f4c424;
+  --black: #111;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--black);
+  background: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Shared page width */
+.site-header,
+main,
+.site-footer {
+  width: min(100% - 2rem, 940px);
+  margin: 0 auto;
+}
+
+/* Header and search */
+.site-header {
+  padding: 3.5rem 0 2rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-bottom: 2.3rem;
+}
+
+.brand img {
+  width: 92px;
+  height: 92px;
+  object-fit: contain;
+}
+
+h1,
+h2 {
+  margin: 0;
+  font-family: 'Amatic SC', cursive;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 4.1rem;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+
+.search {
+  display: flex;
+  width: 100%;
+  height: 48px;
+  border: 2px solid var(--black);
+  border-radius: 6px;
+}
+
+.search input {
+  min-width: 0;
+  flex: 1;
+  padding: 0.6rem;
+  border: 0;
+  outline: 0;
+  font-size: 1rem;
+}
+
+.search button {
+  display: grid;
+  width: 48px;
+  place-items: center;
+  border: 0;
+  border-left: 1px solid var(--black);
+  background: #fff;
+  cursor: pointer;
+}
+
+.search button img {
+  width: 30px;
+  height: 30px;
+}
+
+/* Recipe card */
+main {
+  padding-bottom: 1.5rem;
+}
+
+.recipe-card {
+  display: flex;
+  gap: 1.3rem;
+  padding: 1.2rem;
+  border: 2px solid var(--black);
+  border-radius: 7px;
+}
+
+.recipe-image {
+  width: 38%;
+  min-height: 210px;
+  object-fit: cover;
+}
+
+.recipe-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 0.1rem 0;
+}
+
+.category {
+  margin: 0 0 2.5rem;
+  padding: 0.25rem 0.4rem;
+  border: 1px solid #888;
+  font-size: 1rem;
+  text-transform: lowercase;
+}
+
+h2 {
+  color: var(--blue);
+  font-size: 2.3rem;
+  line-height: 1;
+}
+
+.rating {
+  margin: 0.35rem 0 0.8rem;
+  color: var(--yellow);
+  font-size: 1.35rem;
+  letter-spacing: 0.1rem;
+}
+
+.rating span:last-child {
+  color: var(--black);
+}
+
+.description {
+  max-width: 420px;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.recipe-link {
+  display: none;
+}
+
+/* Footer and social links */
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 0 2.5rem;
+}
+
+.site-footer > a {
+  color: #00e;
+  font-size: 0.8rem;
+}
+
+.social {
+  display: flex;
+  order: 2;
+  gap: 0.45rem;
+}
+
+.social a {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid var(--black);
+  border-radius: 4px;
+}
+
+.social img {
+  width: 20px;
+  height: 20px;
+}
+
+/* Accessibility helper */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .site-header,
+  main,
+  .site-footer {
+    width: min(100% - 2rem, 300px);
+  }
+
+  .site-header {
+    padding-top: 2rem;
+  }
+
+  .brand {
+    gap: 0.35rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .brand img {
+    width: 64px;
+    height: 64px;
+  }
+
+  h1 {
+    font-size: 2.65rem;
+  }
+
+  .search {
+    height: 37px;
+  }
+
+  .search input {
+    padding: 0.35rem;
+    font-size: 0.8rem;
+  }
+
+  .search button {
+    width: 37px;
+  }
+
+  .search button img {
+    width: 24px;
+    height: 24px;
+  }
+
+  main {
+    padding-bottom: 0.8rem;
+  }
+
+  .recipe-card {
+    display: block;
+    padding: 0.85rem;
+  }
+
+  .recipe-image {
+    display: block;
+    width: 100%;
+    height: 195px;
+    min-height: 0;
+  }
+
+  .recipe-content {
+    padding: 0;
+  }
+
+  .category {
+    margin: 0.4rem 0 1.9rem;
+    font-size: 0.8rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .rating {
+    margin: 0.15rem 0 0.4rem;
+    font-size: 1rem;
+  }
+
+  .description {
+    display: none;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    gap: 0.9rem;
+    padding-top: 0.4rem;
+  }
+
+  .social {
+    order: 0;
+  }
+
+  .site-footer > a {
+    font-size: 0.6rem;
+  }
+}
