@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Ticket</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Event Ticket</h1>
+
+        <form id="event-form" novalidate>
+            <div class="form-grid">
+                <div>
+                    <label for="first-name">First Name</label>
+                    <input id="first-name" type="text" required>
+                </div>
+
+                <div>
+                    <label for="last-name">Last Name</label>
+                    <input id="last-name" type="text" required>
+                </div>
+
+                <div class="full-width">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" required>
+                </div>
+
+                <div>
+                    <label for="type">Type</label>
+                    <select id="type" required>
+                        <option value="">Choose a type</option>
+                        <option value="student">Student</option>
+                        <option value="guest">Guest</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="event-date">Event Date</label>
+                    <input id="event-date" type="date" required>
+                </div>
+
+                <div id="conditional-field" class="full-width" hidden>
+                    <label id="conditional-label" for="conditional-input"></label>
+                    <input id="conditional-input" type="text">
+                </div>
+
+                <button type="submit">Create Ticket</button>
+            </div>
+        </form>
+
+        <div id="message-area"></div>
+    </main>
+</body>
+</html>
