@@ -80,13 +80,14 @@ footer {
 
     #book-intro {
         height: 65vh;
+        width: 50vh;
         display: grid;
         padding-left: 1rem;
         text-align: unset;
         grid-template-rows: .25fr 350px .25fr;
         gap: none;
         justify-content: space-between;
-        align-items: center;
+        text-align: left;
     }
 
     #book-intro img{
